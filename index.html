@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student registration and course enrollment form.">
+
+    <title>StudentHub — Student Registration</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="ambient ambient-a"></div>
+    <div class="ambient ambient-b"></div>
+
+    <header class="topbar">
+        <a class="brand" href="#">
+            <span class="brand-symbol">s.</span>
+            <span>student<span class="brand-accent">hub</span></span>
+        </a>
+
+        <div class="top-note">
+            <span class="online-dot"></span>
+            ADMISSIONS OPEN
+            <span class="top-divider">|</span>
+            2026–27
+        </div>
+    </header>
+
+    <main class="layout">
+
+        <!-- Welcome Panel -->
+
+        <section class="welcome-panel">
+
+            <div class="welcome-orb orb-one"></div>
+            <div class="welcome-orb orb-two"></div>
+
+            <div class="welcome-content">
+
+                <span class="kicker">
+                    <span class="kicker-line"></span>
+                    YOUR FUTURE, YOUR WAY
+                </span>
+
+                <h1>
+                    Big goals<br>
+                    begin with a<br>
+                    <span>small step.</span>
+                </h1>
+
+                <p class="welcome-copy">
+                    A new skill. A fresh opportunity. A future you're excited about.
+                    It all starts with joining the right learning community.
+                </p>
+
+                <div class="welcome-points">
+
+                    <div>
+                        <span class="point-icon">✦</span>
+                        <span>
+                            <b>Learn with purpose</b>
+                            <small>Explore courses that move you forward.</small>
+                        </span>
+                    </div>
+
+                    <div>
+                        <span class="point-icon">↗</span>
+                        <span>
+                            <b>Build your future</b>
+                            <small>Turn your curiosity into real skills.</small>
+                        </span>
+                    </div>
+
+                    <div>
+                        <span class="point-icon">◎</span>
+                        <span>
+                            <b>Join a community</b>
+                            <small>Take your next step with confidence.</small>
+                        </span>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="welcome-bottom">
+                <span>01</span>
+                <span class="bottom-rule"></span>
+                <span>START YOUR JOURNEY</span>
+            </div>
+
+            <div class="floating-tag">
+                <span class="tag-star">✳</span>
+                <span>
+                    <b>Make it happen.</b>
+                    <small>Your journey starts today</small>
+                </span>
+            </div>
+
+        </section>
+
+        <!-- Registration Form -->
+
+        <section class="form-area">
+
+            <div class="form-card">
+
+                <div class="form-heading">
+
+                    <div class="heading-top">
+                        <span class="section-chip">REGISTRATION FORM</span>
+                        <span class="required-note">
+                            <i></i> Required fields
+                        </span>
+                    </div>
+
+                    <h2>Let's get you <span>started.</span></h2>
+
+                    <p>
+                        Share a few details and take the first step towards something great.
+                    </p>
+
+                </div>
+
+                <form id="registrationForm" novalidate>
+
+                    <!-- Personal Information -->
+
+                    <div class="form-section">
+
+                        <div class="section-heading">
+                            <span class="section-number">01</span>
+                            <span>
+                                <b>Personal information</b>
+                                <small>Tell us a little about yourself</small>
+                            </span>
+                        </div>
+
+                        <div class="form-grid">
+
+                            <div class="field full">
+                                <label for="fullName">
+                                    Full name <em>*</em>
+                                </label>
+
+                                <input
+                                    id="fullName"
+                                    name="fullName"
+                                    type="text"
+                                    placeholder="e.g. Aanya Sharma"
+                                    autocomplete="name"
+                                    required
+                                    minlength="2"
+                                >
+
+                                <small class="error" id="fullNameError"></small>
+                            </div>
+
+                            <div class="field">
+
+                                <label for="email">
+                                    Email address <em>*</em>
+                                </label>
+
+                                <input
+                                    id="email"
+                                    name="email"
+                                    type="email"
+                                    placeholder="you@example.com"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                                <small class="error" id="emailError"></small>
+
+                            </div>
+
+                            <div class="field">
+
+                                <label for="mobile">
+                                    Mobile number <em>*</em>
+                                </label>
+
+                                <input
+                                    id="mobile"
+                                    name="mobile"
+                                    type="tel"
+                                    placeholder="10-digit number"
+                                    autocomplete="tel"
+                                    inputmode="numeric"
+                                    maxlength="10"
+                                    required
+                                >
+
+                                <small class="error" id="mobileError"></small>
+
+                            </div>
+
+                            <div class="field">
+
+                                <label for="course">
+                                    Select your course <em>*</em>
+                                </label>
+
+                                <div class="select-wrap">
+
+                                    <select id="course" name="course" required>
+
+                                        <option value="">Choose a course</option>
+                                        <option>Computer Science</option>
+                                        <option>Web Development</option>
+                                        <option>Data Science</option>
+                                        <option>Artificial Intelligence</option>
+                                        <option>Business Administration</option>
+                                        <option>Digital Marketing</option>
+
+                                    </select>
+
+                                </div>
+
+                                <small class="error" id="courseError"></small>
+
+                            </div>
+
+                            <fieldset class="field gender-field">
+
+                                <legend>Gender <em>*</em></legend>
+
+                                <div class="radio-options">
+
+                                    <label class="radio-card">
+                                        <input type="radio" name="gender" value="Male">
+                                        <span class="custom-radio"></span>
+                                        Male
+                                    </label>
+
+                                    <label class="radio-card">
+                                        <input type="radio" name="gender" value="Female">
+                                        <span class="custom-radio"></span>
+                                        Female
+                                    </label>
+
+                                    <label class="radio-card">
+                                        <input type="radio" name="gender" value="Other">
+                                        <span class="custom-radio"></span>
+                                        Other
+                                    </label>
+
+                                </div>
+
+                                <small class="error" id="genderError"></small>
+
+                            </fieldset>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Account Security -->
+
+                    <div class="form-section account-section">
+
+                        <div class="section-heading">
+
+                            <span class="section-number violet">02</span>
+
+                            <span>
+                                <b>Account security</b>
+                                <small>Create a password for your account</small>
+                            </span>
+
+                        </div>
+
+                        <div class="form-grid">
+
+                            <div class="field">
+
+                                <label for="password">
+                                    Create password <em>*</em>
+                                </label>
+
+                                <div class="password-wrap">
+
+                                    <input
+                                        id="password"
+                                        name="password"
+                                        type="password"
+                                        placeholder="At least 8 characters"
+                                        autocomplete="new-password"
+                                        required
+                                        minlength="8"
+                                    >
+
+                                    <button
+                                        class="toggle-password"
+                                        type="button"
+                                        data-target="password"
+                                    >
+                                        Show
+                                    </button>
+
+                                </div>
+
+                                <small class="hint">Minimum 8 characters</small>
+                                <small class="error" id="passwordError"></small>
+
+                            </div>
+
+                            <div class="field">
+
+                                <label for="confirmPassword">
+                                    Confirm password <em>*</em>
+                                </label>
+
+                                <div class="password-wrap">
+
+                                    <input
+                                        id="confirmPassword"
+                                        name="confirmPassword"
+                                        type="password"
+                                        placeholder="Enter it again"
+                                        autocomplete="new-password"
+                                        required
+                                    >
+
+                                    <button
+                                        class="toggle-password"
+                                        type="button"
+                                        data-target="confirmPassword"
+                                    >
+                                        Show
+                                    </button>
+
+                                </div>
+
+                                <small class="hint">
+                                    Make sure both passwords match
+                                </small>
+
+                                <small class="error" id="confirmPasswordError"></small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Terms -->
+
+                    <label class="terms">
+
+                        <input type="checkbox" id="terms">
+
+                        <span class="checkmark"></span>
+
+                        <span>
+                            I agree to the
+                            <a href="#terms">terms and conditions</a>.
+                        </span>
+
+                    </label>
+
+                    <small class="error terms-error" id="termsError"></small>
+
+                    <!-- Submit Button -->
+
+                    <button class="submit-btn" type="submit">
+
+                        <span>Submit registration</span>
+                        <span class="submit-arrow">↗</span>
+
+                    </button>
+
+                    <div class="privacy-note">
+                        <span>♧</span>
+                        Your details are safe with us. We respect your privacy.
+                    </div>
+
+                </form>
+
+                <!-- Success Message -->
+
+                <div
+                    class="success-message"
+                    id="successMessage"
+                    role="status"
+                    aria-live="polite"
+                    hidden
+                >
+
+                    <div class="success-icon">✓</div>
+
+                    <h3>You're all set!</h3>
+
+                    <p id="successText">
+                        Your registration was completed successfully.
+                    </p>
+
+                    <button
+                        type="button"
+                        id="registerAnother"
+                        class="secondary-btn"
+                    >
+                        Register another student
+                    </button>
+
+                </div>
+
+            </div>
+
+            <footer class="page-footer">
+
+                <span>© 2026 StudentHub</span>
+
+                <span>
+                    LEARN <b>•</b> GROW <b>•</b> ACHIEVE
+                </span>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
